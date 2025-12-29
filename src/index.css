@@ -1,0 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import "tailwindcss";
+
+:root {
+
+--color-shadow-grey-50: #eff1f5;
+--color-shadow-grey-100: #dfe2ec;
+--color-shadow-grey-200: #bfc5d9;
+--color-shadow-grey-300: #9fa8c6;
+--color-shadow-grey-400: #808bb3;
+--color-shadow-grey-500: #606e9f;
+--color-shadow-grey-600: #4d5880;
+--color-shadow-grey-700: #394260;
+--color-shadow-grey-800: #262c40;
+--color-shadow-grey-900: #131620;
+--color-shadow-grey-950: #0d0f16;
+
+--color-shadow-grey-50: #eff1f5;
+--color-shadow-grey-100: #dfe3ec;
+--color-shadow-grey-200: #c0c8d8;
+--color-shadow-grey-300: #a0acc5;
+--color-shadow-grey-400: #8191b1;
+--color-shadow-grey-500: #61759e;
+--color-shadow-grey-600: #4e5e7e;
+--color-shadow-grey-700: #3a465f;
+--color-shadow-grey-800: #272f3f;
+--color-shadow-grey-900: #131720;
+--color-shadow-grey-950: #0e1016;
+
+
+--color-jet-black-50: #f0f5f4;
+--color-jet-black-100: #e0ebea;
+--color-jet-black-200: #c1d7d5;
+--color-jet-black-300: #a2c3bf;
+--color-jet-black-400: #84aeaa;
+--color-jet-black-500: #659a95;
+--color-jet-black-600: #517b77;
+--color-jet-black-700: #3c5d59;
+--color-jet-black-800: #283e3c;
+--color-jet-black-900: #141f1e;
+--color-jet-black-950: #0e1615;
+
+--color-shadow-grey-50: #eff1f5;
+--color-shadow-grey-100: #dfe3ec;
+--color-shadow-grey-200: #c0c8d8;
+--color-shadow-grey-300: #a0acc5;
+--color-shadow-grey-400: #8191b1;
+--color-shadow-grey-500: #61759e;
+--color-shadow-grey-600: #4e5e7e;
+--color-shadow-grey-700: #3a465f;
+--color-shadow-grey-800: #272f3f;
+--color-shadow-grey-900: #131720;
+--color-shadow-grey-950: #0e1016;
+
+--text-primary-50: #ededf8;
+--text-primary-100: #dadbf1;
+---text-primary-200: #b6b7e2;
+---text-primary-300: #9193d4;
+--text-primary-400: #6c6fc6;
+--text-primary-500: #474bb8;
+--text-primary-600: #393c93;
+--text-primary-700: #2b2d6e;
+--text-primary-800: #1d1e49;
+--text-primary-900: #0e0f25;
+--text-primary-950: #0a0b1a;
+
+
+
+
+--font-sans:"poppins" , sans-serif
+}
+
+.bg-gradient-to-bottom{
+    background-image: url("../src/assets/Noise.webp"), linear-gradient(to bottom, var(--color-shadow-grey-600), var(--color-jet-black-800));
+}
+
+.transistion{
+    --transition-fast: all 0.2s ease-in-out;
+  --transition-medium: all 0.4s ease-in-out;
+  --transition-slow: all 0.8s ease-in-out;
+
+}
+
+.bg-gradient-to-top{
+      background-image: url("../src/assets/Noise.webp"), linear-gradient(to top, var(--color-shadow-grey-600), var(--color-jet-black-800))
+}
